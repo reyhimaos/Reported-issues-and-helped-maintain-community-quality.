@@ -1,1 +1,1 @@
-# Reported-issues-and-helped-maintain-community-quality.
+# Reported-issues-and-helped-maintain-community-quality.h
